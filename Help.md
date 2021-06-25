@@ -17,3 +17,15 @@ Please send the following information to [pgriess@std.in](mailto://pgriess@std.i
 ```
 Array.from(document.querySelectorAll('button')).map((n) => { return n.textContent; }).join('!');
 ```
+
+## My icons stay dark all the time
+
+![Disabled camera](https://github.com/pgriess/streamdeck-workrooms/raw/main/assets/state_camera_none%402x.png)
+
+This means that the plugin believes you are not currently on a call. The dark icon is meant to indicate that the action is disabled.
+
+This can happen for a variety of reasons
+
+* You are not currently on a call. In this case, there's nothing for the action to do.
+* You are on a call, but in a non-Chrome browser.
+* You are on a call in Chrome, but have not enabled "Allow JavaScript from Apple Events" in the View->Developer menu.
