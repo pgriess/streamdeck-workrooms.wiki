@@ -1,1 +1,1 @@
-Welcome to the streamdeck-workrooms wiki!
+Do you need help? See the [[Help|Help]] page.
