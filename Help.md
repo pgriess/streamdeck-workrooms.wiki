@@ -1,6 +1,6 @@
 If you need help with the Workplace Rooms Stream Deck plugin, you've come to the right place!
 
-Below are listed common problems that people have run into and how to address them. If you don't see your problem listed here, email me at [pgriess@std.in](mailto://pgriess@std.in) and I'll try to help out.
+Below are listed common problems that people have run into and how to address them. If you don't see your problem listed here, [[report a bug|Bugs]] and I'll try to help out.
 
 ## Some of my actions have a weird question mark badge
 
