@@ -18,7 +18,7 @@ Please send the following information to [pgriess@std.in](mailto://pgriess@std.i
 Array.from(document.querySelectorAll('button')).map((n) => { return n.textContent; }).join('!');
 ```
 
-## My icons stay dark all the time
+## My icons are dark / disabled
 
 ![Disabled camera](https://github.com/pgriess/streamdeck-workrooms/raw/main/assets/state_camera_none%402x.png)
 
