@@ -14,8 +14,10 @@ The plugin works by looking at the names of the buttons on the webpage and these
 
 Please [[report a bug|Bugs]] and include the following additional information:
 
-On an active Workplace Rooms call, select the View->Developer->JavaScript Console menu item. Run the following code into the console and send the results. This should be something like "Turn Off Camera!Mute Microphone!Test Speaker!Settings!Close!Submit!Submit". Note that the specific words will likely be different, e.g. if your language is not English.
+On an active Workplace Rooms call, select the View->Developer->JavaScript Console menu item. Run the following code into the console and send the results.
 
 ```
 Array.from(document.querySelectorAll('button')).map((n) => { return n.textContent; }).join('!');
 ```
+
+This should be something like `"Turn Off Camera!Mute Microphone!Test Speaker!Settings!Close!Submit!Submit"`. Note that the specific words will likely be different, e.g. if your language is not English.
