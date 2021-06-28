@@ -1,6 +1,6 @@
 If you need help with the Workplace Rooms Stream Deck plugin, you've come to the right place!
 
-Below are listed common problems that people have run into and how to address them. If you don't see your problem listed here, [[report a bug|Bugs]] and I'll try to help out.
+Below are some common problems that people have run into and how to address them. If you see a white message like "E1" on one of your aciton buttons, take a look at the [[errors|Errors]] page for how to fix the problem. Finally, if you don't see your issues listed in either of these places, [[report a bug|Bugs]] and I'll try to help out.
 
 ## All of my actions are dark / disabled
 
