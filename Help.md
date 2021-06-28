@@ -12,8 +12,6 @@ If you run the action by pressing the button, it will open up your web browser t
 
 ## All of my actions are dark / disabled
 
-![Disabled camera](https://github.com/pgriess/streamdeck-workrooms/raw/main/assets/state_camera_none%402x.png)
-
 This means that the plugin believes you are not currently on a call. The dark icon is meant to indicate that the action is disabled.
 
 This can happen for a variety of reasons
@@ -22,7 +20,5 @@ This can happen for a variety of reasons
 * You are on a call, but in a non-Chrome browser.
 
 ## One of my actions is dark / disabled
-
-![Disabled camera](https://github.com/pgriess/streamdeck-workrooms/raw/main/assets/state_hand_none%402x.png)
 
 If only one of your icons is disabled, but the others are active this means that the current call doesn't support the given action. For example, calls with fewer than 3 people do not support the raise hands feature and as a result there is no button on the webpage.
