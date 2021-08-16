@@ -2,9 +2,7 @@
 
 The plugin was unable to invoke the helper script to query the browser.
 
-This is often due to Chrome having "Allow JavaScript from Apple Events" disabled in the View->Developer menu.
-
-If this option was already enabled and you are still seeing this error, look in the `~/Library/Logs/streamdeck-workrooms.log` log file for further details and consider [[reporting a bug|Bugs]].
+Look in the `~/Library/Logs/streamdeck-workrooms.log` log file for further details and consider [[reporting a bug|Bugs]].
 
 # E2
 
@@ -21,3 +19,7 @@ Array.from(document.querySelectorAll('button')).map((n) => { return n.textConten
 ```
 
 This should be something like `"Turn Off Camera!Mute Microphone!Test Speaker!Settings!Close!Submit!Submit"`. Note that the specific words will likely be different, e.g. if your language is not English.
+
+# E3
+
+This indicates that Chrome has "Allow JavaScript from Apple Events" disabled in its View->Developer menu. Enable this and the error should resolve itself.
