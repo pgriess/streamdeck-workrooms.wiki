@@ -15,7 +15,7 @@ Please [[report a bug|Bugs]] and include the following additional information:
 On an active Workplace Rooms call, select the View->Developer->JavaScript Console menu item. Run the following code into the console and send the results.
 
 ```
-Array.from(document.querySelectorAll('button')).map((n) => { return n.textContent; }).join('!');
+Array.from(document.querySelectorAll('span')).map((n) => { return n.textContent; }).join('!');
 ```
 
 This should be something like `"Turn Off Camera!Mute Microphone!Test Speaker!Settings!Close!Submit!Submit"`. Note that the specific words will likely be different, e.g. if your language is not English.
